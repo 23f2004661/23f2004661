@@ -19,13 +19,6 @@ I enjoy working at the intersection of **data, algorithms, and systems**, with a
   - LLM-powered pipelines
   - Async systems and APIs
   - Browser automation and scraping
-- **Security & Applied Cryptography**
-  - Digital signatures, commitments, ZK ideas
-  - Secure protocols and system design
-- **Algorithmic Thinking**
-  - Data structures & algorithms
-  - Time–space complexity and trade-offs
-
 ---
 
 ## 🧠 What I Like Building
