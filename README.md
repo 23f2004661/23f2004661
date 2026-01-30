@@ -1,91 +1,79 @@
-# Hi, I’m Tarang 👋
+# Hi, I'm Tarang 👋
 
-I’m a **Data Science undergraduate** interested in building **rigorous, end-to-end intelligent systems** — from mathematical foundations and algorithms to real-world implementations involving distributed systems, security, and large language models.
+**Data Science Undergraduate** building rigorous, end-to-end intelligent systems.
 
-I enjoy working at the intersection of **data, algorithms, and systems**, with a strong focus on *how things work under the hood*.
+I work at the intersection of **data, algorithms, and systems** — combining mathematical foundations with production-ready implementations. I care deeply about *how things work under the hood*.
 
 ---
 
-## 🔍 Areas of Interest
+## 🔍 What I Focus On
 
-- **Data Science & Machine Learning**
-  - Statistical learning theory
-  - Probabilistic modeling
-  - Classical ML and modern deep learning
-- **Mathematical Foundations**
-  - Linear algebra, probability, optimization
-  - Information theory and cryptography (applied)
-- **Systems + AI**
-  - LLM-powered pipelines
-  - Async systems and APIs
-  - Browser automation and scraping
+**Data Science & ML**  
+Statistical learning, probabilistic modeling, classical ML + deep learning
+
+**Mathematical Foundations**  
+Linear algebra, probability, optimization, information theory, applied cryptography
+
+**Systems + AI**  
+LLM pipelines, async APIs, browser automation, distributed systems
+
 ---
 
-## 🧠 What I Like Building
+## 🧠 What I Build
 
-- End-to-end **ML / LLM systems**, not just notebooks  
-- Projects that combine **theory + implementation**
-- Tools that automate reasoning, decision-making, or analysis
-- Research-style projects with clear assumptions and limitations
+✨ End-to-end **ML/LLM systems**, not just notebooks  
+🔗 Projects combining **theory + implementation**  
+🤖 Tools that automate reasoning and decision-making  
+📐 Research-style work with clear assumptions and limitations
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages**
-- Python, C/C++, JavaScript
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-**ML / Data**
-- NumPy, Pandas, scikit-learn
-- PyTorch (learning & experimentation)
-- Statistical analysis & visualization
-
-**Systems**
-- FastAPI, REST APIs
-- Async programming
-- Playwright / browser automation
-
-**AI**
-- Large Language Models (prompting, function calling, orchestration)
-- Multi-modal pipelines
-
-**Other**
-- Git & GitHub
-- Linux-based workflows
+**Specialties**: LLMs (prompting, function calling, orchestration) • Async systems • Browser automation • Statistical analysis
 
 ---
 
-## 📌 Featured Work
+## 📌 Featured Projects
 
-You’ll find repositories here that focus on:
-- Intelligent automation using LLMs
-- Data-driven decision systems
-- Academic-style explorations of ML foundations
+**🤖 AI-Powered Quiz Solver** - Automated multi-step quiz solver using Playwright, Gemini, and recursive logic  
+**🚗 Vehicle Parking System** - Full-stack management with real-time tracking (Flask + Vue.js)  
+**🚀 Automatic App Builder** - AI service that generates, deploys, and updates apps via GitHub Pages  
+**💼 Job Market Skill Analyzer** - Data-driven insights from placement emails using NLP + LLM synthesis
 
-Each project is documented with **clear problem statements, design choices, and future improvements**.
+> Each project includes clear documentation, design rationale, and scalability considerations
 
 ---
 
 ## 📚 Currently Exploring
 
-- Deeper ML theory (bias–variance, generalization)
-- Scalable LLM system design
-- Secure and privacy-preserving computation
-- Transitioning from data science to **algorithm + system-level AI**
+🔬 Deeper ML theory (bias-variance, generalization, PAC learning)  
+🏗️ Scalable LLM system design (RAG, multi-agent orchestration)  
+🔐 Privacy-preserving computation (differential privacy, federated learning)  
+⚡ Transitioning to **algorithm + system-level AI**
 
 ---
 
 ## 🎯 Long-Term Goal
 
-To work on **deeply technical problems** in AI and systems — where understanding mathematics, algorithms, and engineering *all matter*.
+To work on **deeply technical problems** in AI and systems — where mathematics, algorithms, and engineering all matter.
 
 ---
 
-## 🤝 Let’s Connect
+## 🤝 Let's Connect
 
-If you’re interested in:
-- ML foundations  
-- LLM systems  
-- Research-driven engineering  
+Interested in ML foundations, LLM systems, or research-driven engineering?  
+Feel free to explore my repositories or reach out!
 
-Feel free to explore my repositories or reach out.
+💡 *"Building intelligent systems that are both mathematically sound and production-ready"*
